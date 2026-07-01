@@ -1,0 +1,5 @@
+<?php
+require_once __DIR__.'/../includes/functions.php';
+session_start_safe();
+session_unset(); session_destroy();
+redirect('admin/login.php');
